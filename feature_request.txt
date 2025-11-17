@@ -1,0 +1,5 @@
+1. Improve UI responsiveness
+2. Add dark mode
+3. Enable offline access
+4. Add data export option
+5. Improve search speed
