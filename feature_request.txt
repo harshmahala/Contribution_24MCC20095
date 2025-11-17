@@ -3,3 +3,4 @@
 3. Enable offline access
 4. Add data export option
 5. Improve search speed
+Extra Detail: These features will improve user experience and reduce load time.
